@@ -3,7 +3,6 @@
   "description": "the path module from node core for browsers",
   "version": "1.0.4",
   "files": [
-    "CHANGELOG.md",
     "index.js"
   ],
   "author": {
