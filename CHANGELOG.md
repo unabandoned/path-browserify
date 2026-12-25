@@ -4,6 +4,13 @@ All notable changes to this project will be documented in this file.
 
 This project adheres to [Semantic Versioning](http://semver.org/).
 
+## [1.0.5](https://github.com/unabandoned/path-browserify/compare/path-browserify-v1.0.4...path-browserify-v1.0.5) (2026-12-25)
+
+
+### Dependencies & maintenance
+
+* ship only runtime files ([#67](https://github.com/unabandoned/path-browserify/issues/67)) ([3535879](https://github.com/unabandoned/path-browserify/commit/35358790dd37a66e5bb875a7fc007dd79e515c91))
+
 ## [1.0.4](https://github.com/unabandoned/path-browserify/compare/path-browserify-v1.0.3...path-browserify-v1.0.4) (2026-09-23)
 
 
